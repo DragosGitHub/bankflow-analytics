@@ -1,0 +1,29 @@
+{
+  "name": "bankflow-analytics",
+  "version": "1.0.0",
+  "description": "PostgreSQL source layer of BankFlow Analytics: three synthetic banking databases and a migration runner.",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "validate": "node scripts/migrate.js --validate-only",
+    "reset": "node scripts/migrate.js --reset",
+    "reset:force": "node scripts/migrate.js --reset --yes"
+  },
+  "keywords": [
+    "postgresql",
+    "data-engineering",
+    "banking",
+    "aws",
+    "data-lake",
+    "etl"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.5"
+  }
+}

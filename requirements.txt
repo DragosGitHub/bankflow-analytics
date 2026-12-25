@@ -1,0 +1,6 @@
+# Extraction and Glue management
+boto3>=1.35
+pandas>=2.2
+pg8000>=1.31
+pyarrow>=17
+python-dotenv>=1.0
